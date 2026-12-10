@@ -29,13 +29,6 @@ Industrial Engineering student at **Università di Trento** with a background in
 
 ---
 
-#### 📊 GitHub Stats
-
-![Sebastian's GitHub stats](https://github-readme-stats.vercel.app/api?username=SebastianCikes&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SebastianCikes&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 #### 📫 Contacts
 
 * **Email:** [cikes.sebastian@gmail.com](mailto:cikes.sebastian@gmail.com)
